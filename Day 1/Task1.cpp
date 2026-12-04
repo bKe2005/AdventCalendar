@@ -74,7 +74,7 @@ int main() {
     std::cout<<std::endl;
     std::cout<<std::endl<<"Most repeating value is: "<<mostRepeatingValue<<", and it repeats "<<mostRepeating<<" times";
     std::cout<<std::endl<<"Second most repeating value is: "<<secondMostRepeatingValue<<", and it repeats "<<secondMostRepeating<<" times";
-    std::cout<<std::endl<<"Third most repeating value is: "<<thirdMostRepeatingValue<<", "<<thirdMostRepeating;
+    std::cout<<std::endl<<"Third most repeating value is: "<<thirdMostRepeatingValue<<", and it repeats "<<thirdMostRepeating<< " times";
 
     std::cout<<std::endl<<std::endl<<"All three multiplied are: "<< mostRepeatingValue*secondMostRepeatingValue*thirdMostRepeatingValue<< '\n';
 }
